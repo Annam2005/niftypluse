@@ -1,0 +1,5 @@
+{
+  "name": "NiftyPulse - Indian Stock Market Analytics",
+  "description": "A sophisticated web application to analyze Indian stock market data, including NSE Bhavcopy and FII/DII trading activity. Features include data visualization, trend analysis, alert management, and AI-powered market summaries.",
+  "requestFramePermissions": []
+}
